@@ -25,7 +25,7 @@
 <br />
 
 <details>
-<summary><b><font size="5">📂 ✨ About Me</font></b></summary>
+<summary><b><font size="5">Me & My Stuff</font></b></summary>
 <br />
 
 <div align="left">
@@ -52,6 +52,8 @@ I like to listen to songs when I'm studying, playing, coding, drawing, and any t
 </a>
 </p>
 
+![LGBTQ+ Friendly](https://pride-badges.pony.workers.dev/static/v1?label=lgbtq%2B%20friendly&stripeWidth=6&stripeColors=E40303,FF8C00,FFED00,008026,24408E,732982)
+![Trans Rights](https://pride-badges.pony.workers.dev/static/v1?label=trans%20rights&stripeWidth=6&stripeColors=5BCEFA,F5A9B8,FFFFFF,F5A9B8,5BCEFA)
 
 </div>
 </details>
