@@ -77,14 +77,7 @@ I like to listen to songs when I'm studying, playing, coding, drawing, and any t
 
 ---
 
-<div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://card.shiina.xyz/card/Velrosy?theme=rose" />
-<img src="https://card.shiina.xyz/card/Velrosy" alt="GitHub Stats" />
-</picture>
-</div>
 
----
 
 <div align="center">
 <!-- Profile Views -->
