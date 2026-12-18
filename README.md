@@ -33,7 +33,20 @@
 
 </div>
 </details>
+<div align="center">
+<!-- Profile Views -->
+<img src="https://komarev.com/ghpvc/?username=Velrosy&label=Profile+Views&color=00FFC6&style=flat" alt="GitHub Profile views" />
 
+<br /><br />
+
+<p>🩷 <i>May your day be as lovely as you are</i> 🩷</p>
+
+<br />
+
+<img src="assets/Images/GIF_20260327_183344_330.gif" width="400" alt="Footer GIF" />
+<br />
+<img src="assets/Images/Cloud.webp" width="100%" alt="Cloud Footer" />
+</div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
