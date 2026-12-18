@@ -12,7 +12,10 @@
 
 <a href="https://velrosy.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Velrosy?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://velrosy.xyz/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="Buy me a coffee"></picture></a>
 
-
+<details>
+<summary><b><font size="5">Me & My Stuff</font></b></summary>
+<br />
+  
 <br />
 
 <div align="center">
