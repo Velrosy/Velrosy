@@ -18,6 +18,14 @@
   
 <br />
 
+![LGBTQ+ Friendly](https://pride-badges.pony.workers.dev/static/v1?label=lgbtq%2B%20friendly&stripeWidth=6&stripeColors=E40303,FF8C00,FFED00,008026,24408E,732982)
+![Trans Rights](https://pride-badges.pony.workers.dev/static/v1?label=trans%20rights&stripeWidth=6&stripeColors=5BCEFA,F5A9B8,FFFFFF,F5A9B8,5BCEFA)
+
+</div>
+</details>
+
+<br />
+
 <div align="center">
 <img src="assets/Images/Velrosy.png" width="300" alt="Velrosy Avatar" />
 </div>
