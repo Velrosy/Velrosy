@@ -238,10 +238,6 @@
           {
             "icon": "brand:rust",
             "label": "Axum"
-          },
-          {
-            "icon": "brand:socketdotio",
-            "label": "Socket.IO"
           }
         ]
       },
