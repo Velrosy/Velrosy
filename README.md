@@ -1,95 +1,19 @@
 <div align="center">
 
-<img src="assets/Images/12884955b4b1b911b05ddef754c6ca60.gif" width="100%" alt="Header Banner" />
- 
-<br /><br />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Heyy! I&#x27;m Velros"></picture>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Sour+Gummy&size=40&pause=1000&color=FEFFEC&center=true&vCenter=true&repeat=false&width=435&lines=Hey+I'm+velrosy+%F0%9F%91%8B" alt="Typing SVG" />
-</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="My Environment &amp; Toolkit"></picture>
 
-<br />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Sour+Gummy&size=30&pause=1000&color=FEFFEC&center=true&vCenter=true&width=435&lines=Welcome+to+my+world" alt="Typing SVG" />
-</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-<br />
+<a href="https://velrosy.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Velrosy?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://velrosy.xyz/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="Buy me a coffee"></picture></a>
 
-<div align="center">
-<img src="assets/Images/Velrosy.png" width="300" alt="Velrosy Avatar" />
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-<br />
+<a href="https://metawka.github.io/expressive-profile/?from=Velrosy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-<details>
-<summary><b><font size="5">Me & My Stuff</font></b></summary>
-<br />
-
-<div align="left">
-
-<img src="assets/Images/1093177684193980546.png" width="120" align="right" alt="Icon" />
-
-I'm just a human who loves building: discord bots, websites, tools, and anything I want. I have fun doing that, so I think this is better than being the best.
-
-I like art and I strive to turn everything I do into a painting.
-
-I like to listen to songs when I'm studying, playing, coding, drawing, and any time 🎶.
-
-<br />
-
-<img src="assets/Images/oshi-no-ko-idol.gif" width="100%" alt="Oshi no ko" />
-
-<br /><br />
-
-
-<h4>My Discord Account</h4>
-<p>
-<a href="https://discord.com/users/264004753447452674">
-<img src="https://lanyard.cnrad.dev/api/264004753447452674?bg=7f6a6a&theme=dark&showDisplayName=true&idleMessage=Silly%20" alt="Discord Presence" />
-</a>
-</p>
-
-![LGBTQ+ Friendly](https://pride-badges.pony.workers.dev/static/v1?label=lgbtq%2B%20friendly&stripeWidth=6&stripeColors=E40303,FF8C00,FFED00,008026,24408E,732982)
-![Trans Rights](https://pride-badges.pony.workers.dev/static/v1?label=trans%20rights&stripeWidth=6&stripeColors=5BCEFA,F5A9B8,FFFFFF,F5A9B8,5BCEFA)
-
-</div>
-</details>
-
-<br />
-
-<div align="center">
-<img src="assets/Images/f5a341f4400f1b742384a72083235eeaef6dfdf1.webp" width="100%" alt="Decorative Banner" />
-</div>
-
----
-
-## 🚀 Projects
-
-| Project Name | Description | Status |
-|--------------|-------------|--------|
-| **Star Bot™️** | AI Bot & Powerful Moderation system | A past project – sleeping, not gone |
-| **Profile Designer System v1** | Discord Profiles Designer Bot | [Try it now](https://github.com/Velrosy-Space/Profile-Designer-System) |
-| **Discord bot template v0.5** | Build your own discord bot with a powerful and clean handlers | 90% |
-| **More Projects** | Explore all my projects and works in | **[Repositories](https://github.com/Velrosy?tab=repositories)** & **[Havix Studio](https://github.com/Havix-Studio)** |
-
----
-
-
-
-<div align="center">
-<!-- Profile Views -->
-<img src="https://komarev.com/ghpvc/?username=Velrosy&label=Profile+Views&color=00FFC6&style=flat" alt="GitHub Profile views" />
-
-<br /><br />
-
-<p>🩷 <i>May your day be as lovely as you are</i> 🩷</p>
-
-<br />
-
-<img src="assets/Images/GIF_20260327_183344_330.gif" width="400" alt="Footer GIF" />
-<br />
-<img src="assets/Images/Cloud.webp" width="100%" alt="Cloud Footer" />
 </div>

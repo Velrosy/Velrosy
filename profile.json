@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "login": "Velrosy",
+  "seed": "#CA8EAD",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "stack",
+    "about",
+    "projects",
+    "stats",
+    "streak",
+    "buttons",
+    "wave",
+    "socials"
+  ],
+  "hidden": [
+    "socials"
+  ],
+  "hero": {
+    "greeting": "Heyy! I'm",
+    "name": "Velros",
+    "subtitle": "a silly vampire who loves art, coding, gaming, cosplay, and music. Just trying to keep smiling",
+    "typing": true,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "brand:discord",
+        "label": "@velrosyuwu"
+      },
+      {
+        "icon": "brand:spotify",
+        "label": "@Velrosy"
+      },
+      {
+        "icon": "public",
+        "label": "@HaveniaWorld"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "brush",
+        "label": "Dev and Artist "
+      },
+      {
+        "icon": "favorite",
+        "label": "INFP-T - Massive cat person"
+      },
+      {
+        "icon": "star",
+        "label": "I build random, silly things I enjoy — having fun matters more than being the best"
+      }
+    ]
+  },
+  "stack": {
+    "title": "My Environment & Toolkit",
+    "groups": [
+      {
+        "title": "Languages & Programming ",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust "
+          },
+          {
+            "icon": "brand:go",
+            "label": "Go"
+          },
+          {
+            "icon": "brand:swift",
+            "label": "Swift"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:lua",
+            "label": "Lua"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          }
+        ]
+      },
+      {
+        "title": "Tools & DevOps",
+        "items": [
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:obsidian",
+            "label": "Obsidian"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:mongodb",
+            "label": "MongoDB"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:prisma",
+            "label": "Prisma"
+          },
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
+          },
+          {
+            "icon": "brand:redis",
+            "label": "Redis"
+          },
+          {
+            "icon": "brand:gnometerminal",
+            "label": "Bun / pnpm"
+          },
+          {
+            "icon": "brand:vercel",
+            "label": "Vercel"
+          }
+        ]
+      },
+      {
+        "title": "Os & Apps",
+        "items": [
+          {
+            "icon": "brand:linux",
+            "label": "CachyOS"
+          },
+          {
+            "icon": "brand:discord",
+            "label": "Discord"
+          },
+          {
+            "icon": "pets",
+            "label": "HavApps — you should try it 👉🏻 👈🏻"
+          },
+          {
+            "icon": "brand:zenbrowser",
+            "label": "Zen Browser "
+          },
+          {
+            "icon": "brand:heliumbrowser",
+            "label": "Helium Browser"
+          },
+          {
+            "icon": "brand:spotify",
+            "label": "Spotify"
+          }
+        ]
+      },
+      {
+        "title": "FRAMEWORKS(OCCASIONALLY)",
+        "items": [
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:astro",
+            "label": "Astro "
+          },
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind CSS"
+          },
+          {
+            "icon": "brand:threedotjs",
+            "label": "Three.js"
+          },
+          {
+            "icon": "brand:svelte",
+            "label": "Svelte"
+          },
+          {
+            "icon": "brand:jetpackcompose",
+            "label": "Jetpack Compose"
+          },
+          {
+            "icon": "brand:swift",
+            "label": "SwiftUI"
+          },
+          {
+            "icon": "brand:discorddotjs",
+            "label": "Discord.js / Sapphire "
+          },
+          {
+            "icon": "brand:tauri",
+            "label": "Tauri "
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Axum"
+          },
+          {
+            "icon": "brand:socketdotio",
+            "label": "Socket.IO"
+          }
+        ]
+      },
+      {
+        "title": "Notes ",
+        "items": [
+          {
+            "icon": "brand:codefactor",
+            "label": "more exists, just too lazy to list it all"
+          },
+          {
+            "icon": "pets",
+            "label": "just trying, definitely not a pro at everything lol"
+          },
+          {
+            "icon": "terminal",
+            "label": "easily distracted — some projects take months (still haven't finished my portfolio after a year)"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [],
+    "overrides": {
+      "Velrosy": {
+        "icon": "palette"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/264004753447452674"
+      }
+    ],
+    "variant": "chip",
+    "fill": "brand",
+    "card": true,
+    "shape": "pill"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://velrosy.xyz",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/Velrosy?tab=repositories",
+        "style": "tonal"
+      },
+      {
+        "icon": "pets",
+        "label": "Buy me a coffee",
+        "url": "https://velrosy.xyz/projects",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
