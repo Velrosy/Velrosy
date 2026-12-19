@@ -1,7 +1,7 @@
 {
- "key": "771c1538",
+ "key": "1a1f13b3",
  "stars": 2,
- "contributions": 4432,
+ "contributions": 4439,
  "repos": 2,
  "followers": 37,
  "languages": [],
@@ -112,7 +112,7 @@
     "today": false
    },
    {
-    "c": 103,
+    "c": 110,
     "day": 19,
     "today": true
    }
@@ -170,7 +170,7 @@
   {
    "name": "gruvbox-discord",
    "url": "https://github.com/Velrosy/gruvbox-discord",
-   "text": "A clean (Gruvbox) theme for Discord with Dark and Light modes",
+   "text": "Beta . A clean (Gruvbox) theme for Discord with Dark and Light modes",
    "fork": false,
    "stars": 0,
    "language": null,
