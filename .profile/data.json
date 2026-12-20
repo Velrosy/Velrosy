@@ -1,7 +1,7 @@
 {
- "key": "da075f2e",
+ "key": "23bcb703",
  "stars": 2,
- "contributions": 4446,
+ "contributions": 4455,
  "repos": 2,
  "followers": 37,
  "languages": [],
@@ -82,7 +82,7 @@
   ],
   [
    {
-    "c": 7,
+    "c": 16,
     "day": 20,
     "today": true
    },
@@ -157,7 +157,10 @@
     "discord-theme",
     "discord-themes",
     "discord",
-    "gruvbox-theme"
+    "gruvbox-theme",
+    "gruvbox",
+    "gruvbox-colors",
+    "gruvbox-dark"
    ]
   }
  ]
