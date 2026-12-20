@@ -1,10 +1,15 @@
 {
- "key": "43bcb5e0",
+ "key": "139decf3",
  "stars": 2,
- "contributions": 4458,
+ "contributions": 4462,
  "repos": 2,
  "followers": 37,
- "languages": [],
+ "languages": [
+  [
+   "CSS",
+   29469
+  ]
+ ],
  "days": [
   [
    {
@@ -82,7 +87,7 @@
   ],
   [
    {
-    "c": 19,
+    "c": 23,
     "day": 20,
     "today": true
    },
@@ -100,36 +105,23 @@
  },
  "pins": [
   {
-   "name": "The-tiny-library",
-   "url": "https://github.com/Havix-Labs/The-tiny-library",
-   "text": "A tiny library to make your desktop and discord profile look as beautiful as you are🌸",
+   "name": "gruvbox-discord",
+   "url": "https://github.com/Velrosy/gruvbox-discord",
+   "text": "A Gruvbox theme for Discord with dark and light modes.",
    "fork": false,
-   "stars": 6,
-   "language": null,
+   "stars": 0,
+   "language": "CSS",
    "topics": [
-    "anime-wallpaper",
-    "wallpaper",
-    "car-wallpaper",
-    "cute-wallpapers",
-    "desktop",
-    "dotfiles-linux",
+    "vencord",
+    "vencord-theme",
+    "vencord-themes",
+    "discord-theme",
+    "discord-themes",
     "discord",
-    "profiles"
-   ]
-  },
-  {
-   "name": "Profile-Designer-System",
-   "url": "https://github.com/Havix-Labs/Profile-Designer-System",
-   "text": "Discord Profile Designer Bot – v1",
-   "fork": false,
-   "stars": 3,
-   "language": "JavaScript",
-   "topics": [
-    "discord",
-    "discord-bot",
-    "pfp-bot",
-    "profile-design",
-    "designer-bot"
+    "gruvbox-theme",
+    "gruvbox",
+    "gruvbox-colors",
+    "gruvbox-dark"
    ]
   }
  ],
@@ -146,10 +138,10 @@
   {
    "name": "gruvbox-discord",
    "url": "https://github.com/Velrosy/gruvbox-discord",
-   "text": "Beta . A clean (Gruvbox) theme for Discord with Dark and Light modes",
+   "text": "A Gruvbox theme for Discord with dark and light modes.",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "CSS",
    "topics": [
     "vencord",
     "vencord-theme",
