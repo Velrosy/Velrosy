@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "Velrosy",
-  "seed": "#CA8EAD",
+  "seed": "#D395B3",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -23,7 +23,7 @@
   "hero": {
     "greeting": "Heyy! I'm",
     "name": "Velros",
-    "subtitle": "a silly vampire who loves art, coding, gaming, cosplay, and music. Just trying to keep smiling",
+    "subtitle": "a silly vampire",
     "typing": true,
     "avatarShape": "cookie",
     "chips": [
