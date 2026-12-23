@@ -262,7 +262,9 @@
   },
   "projects": {
     "source": "manual",
-    "repos": [],
+    "repos": [
+      "gruvbox-discord"
+    ],
     "overrides": {
       "Velrosy": {
         "icon": "palette"
